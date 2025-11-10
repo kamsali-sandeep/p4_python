@@ -111,8 +111,7 @@
 #         new_list.append(numbers[i])
     
 # print(new_list) 
-numbers = isinstance[1,[2,3]]
-print(numbers)
+
 
 
     
