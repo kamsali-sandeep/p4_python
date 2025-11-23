@@ -46,33 +46,33 @@
 #         print("You win")
 
 # project - 2 (PASSWORD GENERATOR)
-print("==========Password generator")
-import random
-letters = ['a','b','c','d','e','f','g','h','i','j'
-           ,'k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z']
-numbers=[1,2,3,4,5,6,7,8,9,0]
-special_char=["!","@","#","$","%",'^',"*","&","(",")"]
-assume = int(input("how many letter do you want:-"))
-password = ""
-for i in range(1,assume):
-    char = random.choice(letters)
-    password+=char 
-A=(password)
+# print("==========Password generator===============")
+# import random
+# letters = ['a','b','c','d','e','f','g','h','i','j'
+#            ,'k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z']
+# numbers=[1,2,3,4,5,6,7,8,9,0]
+# special_char=["!","@","#","$","%",'^',"*","&","(",")"]
+# assume = int(input("how many letter do you want:-"))
+# password = ""
+# for i in range(1,assume):
+#     char = random.choice(letters)
+#     password+=char 
+# A=(password)
 
-asuume_2 = int(input("How many numbers do you want:-"))
-for  j in range(1,asuume_2):
-    char1=random.choice(numbers)
-    password = password + str(char1)
-B = password
+# asuume_2 = int(input("How many numbers do you want:-"))
+# for  j in range(1,asuume_2):
+#     char1=random.choice(numbers)
+#     password = password + str(char1)
+# B = password
 
-assume_3 = int(input("How many symbols do yo want:-"))
-for k in range(1,assume_3):
-    char2 = random.choice(special_char)
-    password = password + str(char2)
-C = password 
-a=A,B,C
-random.shuffle(a)
-print(a)
+# assume_3 = int(input("How many symbols do yo want:-"))
+# for k in range(1,assume_3):
+#     char2 = random.choice(special_char)
+#     password = password + str(char2)
+# C = password 
+# a=A,B,C
+# random.shuffle(a)
+# print(a)
 
 
 
